@@ -1,0 +1,17 @@
+[
+  {
+    "role": "user",
+    "content": "I can't setup a portfolio",
+    "timestamp": "2025-08-09T15:15:25.796780"
+  },
+  {
+    "role": "user",
+    "content": "I'd like to start a portfolio",
+    "timestamp": "2025-08-09T15:28:23.717077"
+  },
+  {
+    "role": "user",
+    "content": "exit",
+    "timestamp": "2025-08-09T15:31:02.582650"
+  }
+]

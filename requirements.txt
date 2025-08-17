@@ -1,0 +1,11 @@
+openai
+yfinance
+python-dotenv
+colorama
+rich
+newsapi-python
+pyttsx3
+tabulate
+pygame
+pandas
+requests

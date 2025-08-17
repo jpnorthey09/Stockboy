@@ -1,0 +1,35 @@
+{
+  "display_settings": {
+    "text_color": "white",
+    "status_color": "white",
+    "error_color": "white",
+    "terminal_width": 80,
+    "show_timestamps": false
+  },
+  "tts_settings": {
+    "enabled": false,
+    "voice_rate": 150,
+    "voice_volume": 0.8,
+    "robotic_voice": true
+  },
+  "ai_settings": {
+    "model": "gpt-4",
+    "temperature": 0.7,
+    "max_context_messages": 10
+  },
+  "news_settings": {
+    "default_days": 7,
+    "max_articles": 5
+  },
+  "system_settings": {
+    "auto_save_config": true,
+    "conversation_file": "conversation_history.json"
+  },
+  "user_settings": {
+    "name": "JP",
+    "trading_style": "Swing trading",
+    "preferred_industry": "Healthcare & Biotech",
+    "risk_tolerance": "High",
+    "experience_level": "Intermediate"
+  }
+}
